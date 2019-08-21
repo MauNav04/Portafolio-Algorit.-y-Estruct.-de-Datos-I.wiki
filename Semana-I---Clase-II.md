@@ -1,4 +1,4 @@
-**Conceptos Básicos**
+   **Conceptos Básicos**
 
 **Objetos:**
 
@@ -27,9 +27,12 @@ Debe ser una variable para un objeto. Es una característica o propiedad que des
 Analizar, diseñar y construir programas a partir de objetos.
 
 
-**Conceptos**
+
+   **Conceptos**
+
 
 **Abtracción:**
+
 Representación no exacta de la realidad.
 
 
