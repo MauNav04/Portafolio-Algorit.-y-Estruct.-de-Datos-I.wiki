@@ -1,0 +1,1 @@
+Este día no hubo clases debido al feriado por la celebración del 2 de Agosto.
