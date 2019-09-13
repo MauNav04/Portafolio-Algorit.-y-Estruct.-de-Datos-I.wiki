@@ -1,4 +1,5 @@
-Se inició la clase haciendo una revisión del Quiz# 3
+Se inició la clase haciendo una revisión del Quiz# 3 
+***
 
 ## Pilas:
 Listas enlazadas con la funcionalidad de LIFO (Last In First Out).
