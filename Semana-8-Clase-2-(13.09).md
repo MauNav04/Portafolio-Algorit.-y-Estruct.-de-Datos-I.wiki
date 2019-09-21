@@ -35,6 +35,13 @@ Hace referencia a la manera de calcular la complejidad relativa de un algoritmo.
 Al ser n^2 la variable de mayor grado en la fórmula, entonces su Big O sería:
 O(n^2)
 
+### Selection sort
+Es un algoritmo de ordenamiento de **complejidad** de O = n^2.
+
+Funciona en el ordenamiento de grupos de datos no muy grandes.
+
+El algoritmo evalúa un conjunto de datos en repetidas ocasiones encontrando en cada una el mínimo elemento y colocándolo al inicio.
+
 ***
 
 **_Nota:_** *Ver material sobre algoritmos de ordenamiento que se subirá al tec digital.
