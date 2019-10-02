@@ -1,7 +1,7 @@
 # Algoritmos de búsqueda y ordenamiento
 ### ¿Qué es un algoritmo?
 Un algoritmo es un conjunto de instrucciones precisas y finitas que al ejecutarse permiten resolver un problema. No deben tener ambigüedad.
-Los algoritmos deben ser efectivos, pero no siempre son eficientes. Pero siempre se busca la mayor eficiente.
+Los algoritmos deben ser efectivos, pero no siempre son eficientes. Pero siempre se busca el más eficiente.
 
 Generalmente se prueban varios algoritmos en base a una variable, para probar cuál es el de mayor eficiencia. Cuando se quiere evaluar complejidad, se pueden evaluar dos características, las cuales son tiempo (CPU) y espacio (Disco duro, memoria, entre otros)
 
