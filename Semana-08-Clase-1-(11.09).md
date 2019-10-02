@@ -2,7 +2,7 @@ Se inició la clase haciendo una revisión del Quiz# 3
 ***
 
 ## Pilas
-Una pila es una estructura la cual permite acceder a un solo ítem en dicha estructura, específicamente el último en ser agregado. Las pilas trabajan con un formato** Lifo** (Last in first out).
+Una pila es una estructura la cual permite acceder a un solo ítem en dicha estructura, específicamente el último en ser agregado. Las pilas trabajan con un formato **Lifo** (Last in first out).
 
 **Se utiliza en:**
 -	Procesadores 
