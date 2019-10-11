@@ -25,9 +25,10 @@ Los árboles son pequeños en el tope, pero conforme se baja, se hacen más anch
 Los árboles tienen niveles, el nivel cero es en el que se encuentra la **raíz**. 
 
 ## IMPLEMENTACIÓN:
-Implementar sistemas de archivos
-Organizar la información que será buscada
-En bases de datos la información se almacena como **árboles B** o alguna de las variaciones de las mismas.
+### Usos:
+* Implementar sistemas de archivos
+* Organizar la información que será buscada
+* En bases de datos la información se almacena como **árboles B** o alguna de las variaciones de las mismas.
 
 ### Aplicaciones 
 * Compresión de algoritmos
