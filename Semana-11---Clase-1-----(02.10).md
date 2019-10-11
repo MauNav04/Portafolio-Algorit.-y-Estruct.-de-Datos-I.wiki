@@ -3,11 +3,11 @@
 ### ¿Qué es un árbol?
 Es una estructura de almacenamiento que se utiliza en programación, el cual mezcla las ventajas de los arreglos ordenados y las listas enlazadas.
 
-* Arreglos 
+###  Arreglos 
 * Búsqueda rápida
 * Insert / elim es difícil y lento
 
-* Listas
+###  Listas
 * Búsqueda lenta
 * Insert / elim es fácil y rápido
 
