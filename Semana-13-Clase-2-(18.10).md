@@ -20,3 +20,19 @@ Si se quiere insertar una llave se busca la ruta de posicionamiento del valor, s
 
 ssplitting node involve 
 separa el nod en  mitades para que sigan estando en el mismo nivel, la llave que esté a la mitad va a s ubir a la página padre y esa operaciónde split se puede propagar hasta llegar a la raíz.
+
+
+## Variaciones de los árboles B
+### Árbol B+
+solamente en las hojas se almacenan la información, los nodos internos solo tienen referencias que guían hasta las hojas
+y generalmente las hojas tienen referencias a su hermano derecho
+
+### Árbol B*
+* Todos los nodos menos la ráiz y las hojas tienen como máximo m hijos
+* Todos los nodos menos la ráiz y las hojas tiene almenos  (2*m-1)/3 hijos
+* La raíz tiene al menos 2 y como máximo 2[2(2m-2)/3]+1 hijos
+* Todas las hojas deben estar ne el mismo nivel
+* Hace el split diferente por lo que la inserción es más lenta ya que hay que hacer un corrimeinto en todas las estructuras
+
+***
+Se realizó una actividad para comprender de mejor manera las diferentes tipos de eliminaciones que se pueden realizar dentro de un árbol B
