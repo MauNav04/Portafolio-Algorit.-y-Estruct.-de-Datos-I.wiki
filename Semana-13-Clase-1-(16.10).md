@@ -1,4 +1,4 @@
-##Árbol Heap
+## Árbol Heap
 * Se basa en el concepto de **colas de prioridad**
 * Es un tipo especial de árboles que sirve para implementar colas de prioridad.
 * La colas de prioridad se pueden basar en listas, arreglos, colas o pilas.
