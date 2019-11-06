@@ -1,0 +1,1 @@
+No hubo clases debido a un consejo de área.
