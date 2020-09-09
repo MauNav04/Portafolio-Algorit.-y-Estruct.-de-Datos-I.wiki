@@ -3,7 +3,8 @@
 **-Conceptos**
 
 **•	Encapsulación:**
-Se pueden ocultar métodos y atributos de un objeto. Se pueden ocultar funciones que sean privadas para que otras personas no puedan acceder a dicha información
+Se pueden ocultar métodos y atributos de un objeto. Se pueden ocultar funciones que sean privadas para que otras personas no puedan acceder a dicha información.
+Comprende los atributos y métodos de un objeto, y cada objeto queda como un mismo bloque de memoria.
 
 Ejemplo:
  
